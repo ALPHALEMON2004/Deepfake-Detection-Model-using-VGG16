@@ -1,3 +1,22 @@
 ./data
 ./backup
 ipynb_checkpoints
+
+# Model files
+*.h5
+*.pkl
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE and system files
+.DS_Store
+*.egg-info/
+
+# Environment
+.env
+.venv
+venv/
